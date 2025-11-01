@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --card: rgba(255,255,255,0.08); }
+.glass { background: var(--card); backdrop-filter: blur(10px); }
+.btn { @apply rounded-2xl px-6 py-3 font-semibold shadow-lg active:scale-[0.98] transition; }
+.btn-primary { @apply btn; background: linear-gradient(135deg, theme('colors.magenta'), theme('colors.neon')); }
+.btn-secondary { @apply btn bg-amber text-ink; }
+.card { @apply glass rounded-3xl p-6 shadow-xl; }
+.input { @apply bg-white/10 rounded-xl px-4 py-3 outline-none w-full placeholder-white/50; }
+.badge { @apply inline-flex items-center gap-2 text-sm px-3 py-1 rounded-full bg-sky/20; }
+.pulse { animation: pulse 1.2s infinite; }
+@keyframes pulse { 0%{transform:scale(1)} 50%{transform:scale(1.05)} 100%{transform:scale(1)} }

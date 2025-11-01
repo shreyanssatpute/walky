@@ -1,0 +1,68 @@
+# --- Root Git ignore for WalkyTaky (Node/React/Vite) ---
+
+# Node
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+**/dist/
+**/build/
+
+# Env & local
+.env
+.env.*
+*.local
+**/.env
+**/.env.*
+
+# Logs
+logs
+*.log
+*.log.*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Coverage / caches
+coverage/
+.nyc_output/
+.cache/
+.next/
+.svelte-kit/
+.eslintcache
+.stylelintcache
+
+# Misc
+*.tgz
+*.zip
+*.tar
+*.gz
+*.orig
+*.rej
+
+# Vite
+vite.svg
+.vite/
+**/.vite/
+
+# Mac/Linux
+Icon
+ehthumbs.db
+Desktop.ini
+
+# Generated audio elements (none committed)
+# (No runtime media written to repo)
